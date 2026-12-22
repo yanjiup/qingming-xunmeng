@@ -85,7 +85,8 @@ nav [aria-current]::after,nav a:hover::after{transform:scaleX(1)}
 .landscape,.landscape img,.haze,.petals{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .landscape{z-index:-4}
 .landscape img{object-fit:cover;object-position:52% 49%}
-.night{opacity:0;transition:opacity 1.2s ease-in-out;z-index:-3}
+.night{opacity:0;transition:opacity 1.2s ease-in-out;z-index:-3;background:#0b303d}
+.first-view .painting,.first-view .water,.first-view .guide::before,.first-view .farewell::before,.first-view .farewell::after{background-image:none}
 .haze{background:radial-gradient(ellipse 45% 45% at 20% 48%,#fffdf0af 0%,#fffdf068 45%,transparent 76%);z-index:-2;transition:opacity 1.1s}
 .invitation{position:relative;margin-left:9.4vw;margin-top:-1.2vh;color:#103f34;transition:color .7s;animation:arrive 1.1s cubic-bezier(.2,.65,.32,1) both}
 @keyframes arrive{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}

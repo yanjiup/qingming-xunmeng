@@ -8,6 +8,7 @@
   <meta name="description" content="清明寻梦微信小程序，用照片记录碑文，在地图标记墓址，整理家谱。了解线上纪念、代办委托、公众纪念与灵宠纪念。">
   <link rel="icon" href="assets/bridge.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <link rel="preload" as="image" href="assets/wordmark.webp" fetchpriority="high">
   <script src="main.js" defer></script>
 </head>
 <body>
@@ -64,22 +65,24 @@
     </div>
   </header>
 
-  <main>
+  <main class="first-view">
     <section id="home" class="hero" aria-labelledby="name">
       <picture class="landscape day">
         <source media="(max-aspect-ratio: 3/5)" srcset="assets/spring-mobile.webp">
         <source media="(max-aspect-ratio: 10/11)" srcset="assets/spring-tablet.webp">
         <img alt="" src="assets/spring.webp" fetchpriority="high">
       </picture>
-      <picture class="landscape night">
-        <source media="(max-aspect-ratio: 3/5)" srcset="assets/moon-mobile.webp">
-        <source media="(max-aspect-ratio: 10/11)" srcset="assets/moon-tablet.webp">
-        <img alt="" src="assets/moon.webp" fetchpriority="low">
-      </picture>
+      <template id="night-art">
+        <picture class="landscape night">
+          <source media="(max-aspect-ratio: 3/5)" srcset="assets/moon-mobile.webp">
+          <source media="(max-aspect-ratio: 10/11)" srcset="assets/moon-tablet.webp">
+          <img alt="" src="assets/moon.webp" fetchpriority="low">
+        </picture>
+      </template>
       <div class="haze"></div>
       <div class="petals" aria-hidden="true"></div>
       <div class="invitation">
-        <h1 id="name"><img src="assets/wordmark.webp" alt="清明寻梦" width="1440" height="480"><span class="seal" aria-hidden="true">寄思</span></h1>
+        <h1 id="name"><img src="assets/wordmark.webp" alt="清明寻梦" width="1440" height="480" fetchpriority="high"><span class="seal" aria-hidden="true">寄思</span></h1>
         <p class="motto">别让思念，找不到方向<span>。</span></p>
         <p class="summary">记录墓址与家谱，远在他乡也能委托祭扫。</p>
         <div class="actions">
@@ -99,7 +102,7 @@
         </div>
         <div class="device" aria-live="polite">
           <div id="screen" role="tabpanel" aria-labelledby="tab-home">
-            <img src="assets/home.webp" width="620" height="1170" loading="lazy" alt="清明寻梦首页，右下方有添加和我的两个入口">
+            <img src="assets/home.webp" width="620" height="1170" loading="lazy" fetchpriority="low" alt="清明寻梦首页，右下方有添加和我的两个入口">
             <img src="assets/photo.webp" width="620" height="1170" loading="lazy" hidden alt="添加纪念档案的照片上传和基本信息填写界面">
             <img src="assets/family.webp" width="620" height="1170" loading="lazy" hidden alt="纪念对象、录入家谱、地图选点和当前位置界面">
           </div>

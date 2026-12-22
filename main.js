@@ -36,10 +36,22 @@ document.addEventListener('keydown', event => {
   }
 });
 
+// 留出首屏带宽。直达内页、滚动或选择夜景时立即加载其余画面。
+function revealArtwork() {
+  const night = $('#night-art');
+  if (!night) return;
+  night.replaceWith(night.content);
+  $('main').classList.remove('first-view');
+}
+if (location.hash && location.hash !== '#home') revealArtwork();
+window.addEventListener('load', revealArtwork, {once:true});
+window.addEventListener('scroll', revealArtwork, {once:true, passive:true});
+
 const scenes = all('.scene button');
 scenes.forEach(option => {
   option.onclick = () => {
     const night = option.classList.contains('night-option');
+    if (night) revealArtwork();
     document.body.classList.toggle('moonlit', night);
     scenes.forEach(button => button.setAttribute('aria-pressed', button === option));
     $('meta[name="theme-color"]').content = night ? '#082e40' : '#f5f3e8';
