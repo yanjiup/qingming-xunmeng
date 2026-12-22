@@ -183,9 +183,17 @@ all('dialog').forEach(dialog => {
 });
 
 const link = $('#wechat-open input');
+// 微信及移动设备保留原生链接，普通桌面浏览器展示手机扫码入口。
+if (matchMedia('(hover: hover) and (pointer: fine)').matches &&
+  !/MicroMessenger|Android|Mobile|iPad|iPhone|HarmonyOS/i.test(navigator.userAgent)) {
+  all('.launch').forEach(anchor => { anchor.dataset.wechat = ''; });
+} else {
+  all('.wx-help').forEach(button => { button.hidden = false; });
+}
 all('[data-wechat]').forEach(button => {
   button.setAttribute('aria-haspopup', 'dialog');
-  button.onclick = () => {
+  button.onclick = event => {
+    event.preventDefault();
     if ($('#service').open) $('#service').close();
     $('.feedback').textContent = '';
     $('#wechat-open').showModal();
@@ -202,7 +210,7 @@ $('#copy').onclick = async () => {
     link.select();
     try { copied = document.execCommand('copy'); } catch {}
   }
-  $('.feedback').textContent = copied ? '已复制，请粘贴到微信聊天中发送。' : '已选中链接，请长按或按 Ctrl+C 复制。';
+  $('.feedback').textContent = copied ? '已复制，请粘贴到微信聊天中发送。' : '已选中口令，请长按或按 Ctrl+C 复制。';
 };
 
 const message = $('#letter textarea');

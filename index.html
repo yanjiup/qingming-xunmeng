@@ -86,9 +86,10 @@
         <p class="motto">别让思念，找不到方向<span>。</span></p>
         <p class="summary">记录墓址与家谱，远在他乡也能委托祭扫。</p>
         <div class="actions">
-          <button class="btn primary" data-wechat><svg><use href="#wechat"/></svg>打开小程序</button>
+          <a class="btn primary launch" href="https://wxmpurl.cn/hlza2IGWfEc"><svg><use href="#wechat"/></svg>打开小程序</a>
           <a class="btn outline" href="#river"><svg><use href="#flower"/></svg>点灯寄思</a>
         </div>
+        <button class="wx-help" data-wechat hidden>其他打开方式</button>
       </div>
       <a class="explore" href="#guide"><span>向下探索</span><i></i></a>
     </section>
@@ -122,7 +123,8 @@
             </button>
             <p>在地图上选点，记下排号和附近的路标，方便下次导航。再录入亲属关系，把家人的名字连成一张家谱。</p>
           </div>
-          <button class="btn primary" data-wechat><svg><use href="#wechat"/></svg>打开小程序</button>
+          <a class="btn primary launch" href="https://wxmpurl.cn/hlza2IGWfEc"><svg><use href="#wechat"/></svg>打开小程序</a>
+          <button class="wx-help" data-wechat hidden>其他打开方式</button>
         </div>
       </div>
     </section>
@@ -172,7 +174,8 @@
       <img src="assets/bridge.svg" width="60" height="60" alt="">
       <h2>清明寻梦</h2>
       <p>在微信「小程序」里搜索「清明寻梦」</p>
-      <button data-wechat class="btn primary"><svg><use href="#wechat"/></svg>打开小程序</button>
+      <a class="btn primary launch" href="https://wxmpurl.cn/hlza2IGWfEc"><svg><use href="#wechat"/></svg>打开小程序</a>
+      <button class="wx-help" data-wechat hidden>其他打开方式</button>
     </section>
   </main>
 
@@ -185,16 +188,17 @@
       <p id="service-detail"></p>
       <strong>小程序内入口</strong>
       <p id="service-path"></p>
-      <button data-wechat class="btn primary"><svg><use href="#wechat"/></svg>打开小程序</button>
+      <a class="btn primary launch" href="https://wxmpurl.cn/hlza2IGWfEc"><svg><use href="#wechat"/></svg>打开小程序</a>
+      <button class="wx-help" data-wechat hidden>其他打开方式</button>
     </div>
   </dialog>
   <dialog id="wechat-open" aria-labelledby="wechat-title">
     <button class="close" aria-label="关闭"><svg><use href="#close"/></svg></button>
-    <div class="app-icon"></div>
-    <h2 id="wechat-title">微信打开「清明寻梦」</h2>
-    <p>在微信搜索 <strong>清明寻梦</strong>，选择「小程序」。<br>也可以把下方链接发给微信文件传输助手，再点开聊天中的链接。</p>
-    <input readonly aria-label="小程序链接" value="#小程序://清明寻梦/wORwdq0L9IyDGAx">
-    <button class="btn primary" id="copy"><svg><use href="#wechat"/></svg>复制小程序链接</button>
+    <h2 id="wechat-title">微信扫一扫，打开「清明寻梦」</h2>
+    <img class="wx-code" src="assets/wechat.png" width="185" height="185" alt="清明寻梦微信官方链接二维码">
+    <p>也可以在微信搜索「清明寻梦」，选择「小程序」，或把下方口令发给文件传输助手，再点击聊天里的链接。</p>
+    <input readonly aria-label="微信小程序口令" value="#小程序://清明寻梦/wORwdq0L9IyDGAx">
+    <button class="btn primary" id="copy"><svg><use href="#wechat"/></svg>复制小程序口令</button>
     <p class="feedback" role="status"></p>
   </dialog>
   <dialog id="print" aria-label="纪念笺">

@@ -39,8 +39,17 @@ pins.forEach((pin, index) => {
 
 const contents = $('#contents');
 const links = all('#contents nav a');
+// 手机和微信直接跟随官方链接，桌面浏览器提供二维码。
+if (matchMedia('(hover: hover) and (pointer: fine)').matches &&
+  !/MicroMessenger|Android|Mobile|iPad|iPhone|HarmonyOS/i.test(navigator.userAgent)) {
+  $('.launch').dataset.open = 'wechat';
+  $('.launch').setAttribute('aria-haspopup', 'dialog');
+} else {
+  $('[data-open="wechat"]').hidden = false;
+}
 all('[data-open]').forEach(control => {
-  control.onclick = () => {
+  control.onclick = event => {
+    event.preventDefault();
     if (contents.open) contents.close();
     const dialog = document.getElementById(control.dataset.open);
     if (dialog === contents) {
