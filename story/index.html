@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f8f4e9">
+  <title>清明，有些路一年只走一次｜人间时节</title>
+  <meta name="description" content="一只歪歪的青团，一把偏向我的红伞，一条跟着父亲走了许多年的山路。这个清明，换我带路。">
+  <meta property="og:title" content="清明，有些路一年只走一次">
+  <meta property="og:description" content="我记得父亲淋湿的那半边肩膀，却不记得该往哪边拐。">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://yanjiup.github.io/qingming-xunmeng/story/assets/spring.webp">
+  <link rel="icon" type="image/svg+xml" href="assets/season.svg">
+  <link rel="preload" href="assets/song.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <svg class="defs" aria-hidden="true" width="0" height="0">
+    <defs>
+      <filter id="ink" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feColorMatrix values="0 0 0 0 .047   0 0 0 0 .157   0 0 0 0 .139   -.36 -.36 -.36 1.06 0"/>
+      </filter>
+      <symbol id="flower" viewBox="0 0 40 40">
+        <path id="petal" d="M20 19C8 14 11 0 20 3C28 0 32 13 20 19Z"/>
+        <use href="#petal" transform="rotate(72 20 20)"/><use href="#petal" transform="rotate(144 20 20)"/>
+        <use href="#petal" transform="rotate(216 20 20)"/><use href="#petal" transform="rotate(288 20 20)"/>
+        <circle cx="20" cy="20" r="3" fill="currentColor"/>
+      </symbol>
+      <symbol id="cross" viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></symbol>
+      <symbol id="fold" viewBox="0 0 24 24"><path d="m2 4 6-2 8 3 6-2v17l-6 2-8-3-6 2zM8 2v17m8-14v17"/></symbol>
+      <symbol id="picture" viewBox="0 0 24 24"><rect x="2.5" y="3" width="19" height="18" rx="2"/><path d="m3 17 6-6 6 6m-2-2 4-4 4 4"/><circle cx="15" cy="8" r="1.4"/></symbol>
+    </defs>
+  </svg>
+
+  <header class="masthead">
+    <a class="brand" href="#cover" aria-label="人间时节，回到封面"><img src="assets/season.svg" width="42" height="42" alt="">人间时节</a>
+    <div class="tools">
+      <button id="sound" aria-pressed="false" title="播放雨声">
+        <span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+        <span>听雨</span>
+      </button>
+      <button data-open="contents" aria-haspopup="dialog">目录<span class="lines" aria-hidden="true"></span></button>
+    </div>
+    <div class="progress" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <article>
+      <header class="cover" id="cover">
+        <picture>
+          <source media="(max-aspect-ratio: 4/5)" srcset="assets/spring-tall.webp">
+          <img class="landscape" src="assets/spring.webp" fetchpriority="high" alt="雨后的油菜花田里，父亲撑着一把红伞，牵我走过村外的石板路。">
+        </picture>
+        <div class="breeze" aria-hidden="true"></div>
+        <h1>
+          <span class="title"><img src="assets/title.webp" width="1774" height="887" alt="清明" fetchpriority="high"><span class="seal" aria-hidden="true">怀人</span></span>
+          <span class="subtitle">有些路，一年只走一次</span>
+        </h1>
+        <a class="begin" href="#kitchen">往下读<span aria-hidden="true"></span></a>
+      </header>
+
+      <section id="kitchen" class="kitchen frame" aria-labelledby="first">
+        <div class="still">
+          <img src="assets/morning.webp" alt="灶间蒸笼里，青团还冒着热气。窗外的石阶上是一把红伞。" width="1122" height="1402">
+        </div>
+        <div class="prose">
+          <p class="kicker">清明早起</p>
+          <h2 id="first">给奶奶挑一个</h2>
+          <p>小时候，我家的清明，是从一块洗不干净的砧板开始的。</p>
+          <p>天还没亮，母亲就起来剁艾草。等我睡醒，她已经把砧板刷过两遍。拿手指头一抹，还是绿的。</p>
+          <p>院子里，啪的一声，父亲撑开了奶奶留下的红伞。奶奶说，赶集的人那么多，举一把红的，孩子跑远了也找得着。</p>
+          <p>青团出笼，父亲把竹篮递给我，让我给奶奶挑一个。我挑了个最歪的。</p>
+          <p>“那么多圆的，怎么偏挑它？”</p>
+          <p class="said">“这个是我包的。奶奶认得。”</p>
+        </div>
+      </section>
+
+      <div class="divider" aria-hidden="true"><svg><use href="#flower"/></svg></div>
+
+      <section id="path" class="path frame" aria-labelledby="second">
+        <div class="trail">
+          <div class="prose">
+            <p class="kicker">跟着父亲上山</p>
+            <h2 id="second">你记一记，<br>从哪里拐</h2>
+            <p>一出村，父亲就开始教我认路。我在伞底下，忙着把脚一只一只踩进他的脚印里。</p>
+            <p>嫌他的步子太大，他就走小一点。再小一点。</p>
+          </div>
+          <figure class="map">
+            <div class="terrain">
+              <img src="assets/walk.webp" alt="从村头的石板桥出发，沿田埂上到老梨树，再绕过石墙，走到两棵柏树旁。" width="1536" height="1024" loading="lazy">
+              <svg class="route" viewBox="0 0 1536 1024" aria-hidden="true">
+                <path d="M375 861 Q421 826 563 804"/>
+                <path d="M563 804 C648 791 629 774 706 742 S755 702 784 657"/>
+                <path d="M784 657 C833 618 1065 610 1194 525 C1248 485 1040 480 1279 408 C1368 365 1098 339 1238 301"/>
+              </svg>
+              <button class="pin" style="left:36.65%;top:78.5%" aria-label="石板桥" aria-pressed="true" aria-controls="directions"></button>
+              <button class="pin" style="left:51%;top:64.2%" aria-label="老梨树" aria-pressed="false" aria-controls="directions"></button>
+              <button class="pin" style="left:80.6%;top:29.4%" aria-label="两棵柏树" aria-pressed="false" aria-controls="directions"></button>
+            </div>
+            <figcaption>轻点画中的路标，读一读父亲的话</figcaption>
+          </figure>
+          <div id="directions" aria-live="polite">
+            <p><b>石板桥</b>“过桥就贴着水走。慢点儿，长青苔的那块石头，别踩。”</p>
+            <p hidden><b>老梨树</b>“到梨树底下，往左拐。你看，落在你袖子上的就是梨花。”</p>
+            <p hidden><b>两棵柏树</b>“绕过那截矮墙，看见并排站着的两棵柏树了吧？咱们到了。”</p>
+          </div>
+        </div>
+        <div class="arrive prose">
+          <p>到了山上，父亲蹲下来，拔掉碑前新冒的草，把竹篮里的东西一样一样摆好。然后，他叫了一声“妈”。</p>
+          <p>一年里，只有这一天，我能听见父亲叫妈。</p>
+          <p>我赶紧把那只歪青团，往前挪了挪。</p>
+        </div>
+      </section>
+
+      <section id="fork" class="fork" aria-labelledby="third">
+        <img src="assets/rain.webp" alt="许多年后的山路上，我撑开红伞，和拄着拐杖的父亲站在岔路口。" width="1672" height="941" loading="lazy">
+        <div class="frame">
+          <div class="prose">
+            <p class="kicker">许多年后，又是清明</p>
+            <h2 id="third">这回，换你带路</h2>
+            <p>父亲的膝盖不大好了。出门时，他把伞递给我，自己拄了根拐杖。</p>
+            <p>石板桥还在。过了桥，水渠加了盖，田埂铺成了水泥路。走到岔口，那棵年年落我一袖子花的老梨树，不见了。</p>
+            <p>我站在雨里，想了好一会儿。</p>
+            <p>我记得艾草汁的颜色，记得竹篮提手上有一根扎人的刺。连父亲每次收起伞，左肩总要湿掉一大片，我都记得。</p>
+            <p class="said">可我不记得，该往哪边拐。</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="homeward" class="homeward" aria-labelledby="last">
+        <div class="prose">
+          <p class="kicker">下山的时候</p>
+          <h2 id="last">爸，明年我带你来</h2>
+          <p>“往左。”父亲拿拐杖点了点地，“树是前年那场大风刮倒的。走几步，墙就看得见了。”</p>
+          <p>走到奶奶跟前，我第一次转过身，朝来时的方向看了很久。原来站在这里，正好能看见村口那座桥。</p>
+          <p>下山时，我掏出手机，把岔路口拍了一张。父亲凑过来看，指着照片边上的一小截石墙说，别把这个裁掉。</p>
+          <p>“梨树没了，认这堵墙。”</p>
+          <p>我把伞往父亲那边挪了挪。到了山脚，雨停了。收起伞才发现，今天湿的是我的右肩。</p>
+        </div>
+        <p class="afterword">走了这么多年，我才知道，<br>我认得的，一直是父亲的背影。</p>
+        <img class="evening" src="assets/dusk.webp" alt="雨过天晴，我收起红伞，挽着父亲一步步走下山。远处村庄亮起灯火。" width="2022" height="778" loading="lazy">
+      </section>
+
+      <aside id="memory" class="memory" aria-labelledby="name">
+        <div class="prose">
+          <p class="kicker">写在故事之后</p>
+          <p>故事里的“我”一回头，还有父亲指路。</p>
+          <p>另一个清明，有人在山里转了快两个小时，始终没能找到自家的墓地。这段家事写在一款微信小程序的简介里。开头有一句话，一直让人惦记。</p>
+          <p class="said">“别让思念，找不到方向。”</p>
+          <h2 id="name"><img src="assets/wordmark.webp" alt="清明寻梦" width="1440" height="480" loading="lazy"></h2>
+          <p>下次和家人上山，走到跟前时，不妨也停一停，替下一次带路的人留一份纪念档案。</p>
+          <p>在「清明寻梦」里点「添加」，拍下碑文，核对识别出的姓名和生卒日期。趁人还站在那里，把位置标在地图上。</p>
+          <p>还有一栏叫「备注」。我想，我会把父亲的话写在这里。</p>
+          <blockquote>过桥，岔口往左。沿着石墙走，<br>到两棵柏树底下，就是奶奶了。</blockquote>
+          <div class="actions">
+            <button class="primary" data-open="wechat" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#fold"/></svg>在微信里找「清明寻梦」</button>
+            <a class="text-link" href="https://yanjiup.github.io/qingming-xunmeng/#guide">看看怎么记下这条路</a>
+          </div>
+        </div>
+      </aside>
+    </article>
+  </main>
+
+  <footer>
+    <a class="brand" href="#cover"><img src="assets/season.svg" width="36" height="36" alt="">人间时节</a>
+    <button data-open="poster" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#picture"/></svg>分享这篇文章</button>
+    <a href="#cover">回到封面</a>
+  </footer>
+
+  <dialog id="contents" aria-labelledby="menu-title">
+    <button class="close" aria-label="关闭目录"><svg><use href="#cross"/></svg></button>
+    <h2 id="menu-title">目录</h2>
+    <nav aria-label="文章目录">
+      <a href="#cover">有些路，一年只走一次</a>
+      <a href="#kitchen">给奶奶挑一个</a>
+      <a href="#path">你记一记，从哪里拐</a>
+      <a href="#fork">这回，换你带路</a>
+      <a href="#homeward">爸，明年我带你来</a>
+      <a href="#memory">写在故事之后</a>
+    </nav>
+    <button data-open="poster" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#picture"/></svg>分享这篇文章</button>
+  </dialog>
+
+  <dialog id="wechat" aria-labelledby="find">
+    <button class="close" aria-label="关闭微信指引"><svg><use href="#cross"/></svg></button>
+    <p class="kicker">微信小程序</p>
+    <h2 id="find">清明寻梦</h2>
+    <p>在微信搜索「清明寻梦」，选择「小程序」即可找到。</p>
+    <p>也可以把下方口令发到微信「文件传输助手」，再点开聊天里的小程序链接。</p>
+    <input type="text" readonly aria-label="微信小程序口令" value="#小程序://清明寻梦/wORwdq0L9IyDGAx">
+    <button class="primary" id="copy">复制小程序口令</button>
+    <p class="feedback" role="status"></p>
+  </dialog>
+
+  <dialog id="poster" aria-label="文章分享海报">
+    <button class="close" aria-label="关闭海报"><svg><use href="#cross"/></svg></button>
+    <img src="assets/poster.jpg" alt="清明，有些路一年只走一次。扫码阅读这篇文章。" loading="lazy">
+    <a class="primary" href="assets/poster.jpg" download="清明，有些路一年只走一次.jpg">保存文章海报</a>
+    <p>在微信里也可以长按图片保存</p>
+  </dialog>
+</body>
+</html>
