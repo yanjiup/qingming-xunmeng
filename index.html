@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f5f3e8">
+  <title>清明寻梦 · 别让思念，找不到方向</title>
+  <meta name="description" content="清明寻梦微信小程序，用照片记录碑文，在地图标记墓址，整理家谱。了解线上纪念、代办委托、公众纪念与灵宠纪念。">
+  <link rel="icon" href="assets/bridge.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="definitions" aria-hidden="true">
+    <defs>
+      <filter id="ink" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+        <feColorMatrix values="0 0 0 0 .045 0 0 0 0 .183 0 0 0 0 .163 -.36 -.36 -.36 1.06 0"/>
+      </filter>
+      <symbol id="wechat" viewBox="0 0 32 32">
+        <path fill="currentColor" fill-rule="evenodd" stroke="none" d="M13.6 4.8c-6.3 0-11.4 4.2-11.4 9.3 0 2.7 1.4 5.2 3.9 7l-1 3.4c-.1.4.1.6.5.4l4.1-2.1c.9.2 1.8.4 2.9.5a8.3 8.3 0 0 1-.8-3.3c0-4.8 4.6-8.8 10.3-8.8.8 0 1.6.1 2.4.2C23 7.5 18.9 4.8 13.6 4.8Zm-5.2 6.4a1.5 1.5 0 1 0 3 0 1.5 1.5 0 1 0-3 0Zm7.5 0a1.5 1.5 0 1 0 3 0 1.5 1.5 0 1 0-3 0Zm5.8 1.3c4.9 0 9 3.4 9 7.4 0 2.3-1.4 4.3-3.2 5.6l.8 2.8c.1.4-.1.5-.4.4l-3.3-1.8a11 11 0 0 1-2.9.4c-5 0-9-3.3-9-7.4s4-7.4 9-7.4Zm-4.3 5.3a1.2 1.2 0 1 0 2.4 0 1.2 1.2 0 1 0-2.4 0Zm6.2 0a1.2 1.2 0 1 0 2.4 0 1.2 1.2 0 1 0-2.4 0Z"/>
+      </symbol>
+      <symbol id="flower" viewBox="0 0 32 32">
+        <path d="M16 26C8 20 10 13 16 5c6 8 8 15 0 21Zm0 0C8 27 3 22 2 16c3 0 5 .6 7 2m7 8c8 1 13-4 14-10-3 0-5 .6-7 2M6 16q-1-3 0-7 3 1 6 4m14 3q1-3 0-7-3 1-6 4M7 28.5h18"/>
+      </symbol>
+      <symbol id="sun" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="4.6"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/>
+      </symbol>
+      <symbol id="moon" viewBox="0 0 24 24">
+        <path d="M10 2a10 10 0 1 0 12 12A9 9 0 0 1 10 2Z"/><path d="M18 2v5m-2.5-2.5h5M14 8v2m-1-1h2"/>
+      </symbol>
+      <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+      <symbol id="menu" viewBox="0 0 24 24"><path d="M2 6h20M8 12h14M2 18h20"/></symbol>
+      <symbol id="photo-icon" viewBox="0 0 24 24">
+        <path d="M2 8q0-2 2-2h3l2-3h6l2 3h3q2 0 2 2v10q0 2-2 2H4q-2 0-2-2Z"/><circle cx="12" cy="13" r="4"/>
+      </symbol>
+      <symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 4v15q6-1 10 2 4-3 10-2V4q-5-1-10 2Zm0 0v15M5 8l4 1M5 12l4 1"/></symbol>
+      <symbol id="twig" viewBox="0 0 44 24">
+        <path d="M1 20Q16 17 31 5M13 16q7-4 10-13M7 19q11 0 19-2"/>
+        <path stroke="none" fill="currentColor" d="M15 15Q12 3 21 .8q1 8-6 14Zm7 2q7-8 19-6-5 7-19 6ZM29 7Q33 0 42 1q-3 6-13 6Zm-16 12q10-2 18 4-12 0-18-4Z"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <header class="mast">
+    <a class="brand" href="#home" aria-label="清明寻梦，回到首页">
+      <img src="assets/bridge.svg" width="44" height="44" alt="">清明寻梦
+    </a>
+    <nav id="nav" aria-label="主要导航">
+      <a href="#home" aria-current="location">首页</a>
+      <a href="#guide">小程序导览</a>
+      <a href="#services">纪念服务</a>
+      <a href="#river">点灯寄思</a>
+    </nav>
+    <div class="controls">
+      <button class="sound" type="button" aria-label="播放雨声" title="播放雨声" aria-pressed="false">
+        <span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+      </button>
+      <div class="scene" role="group" aria-label="画面明暗">
+        <button class="day-option" aria-pressed="true" aria-label="日景" title="日景"><svg><use href="#sun"/></svg><span>日景</span></button>
+        <button class="night-option" aria-pressed="false" aria-label="夜景" title="夜景"><svg><use href="#moon"/></svg><span>夜景</span></button>
+      </div>
+      <button class="menu" aria-controls="nav" aria-expanded="false" aria-label="展开导航"><svg><use href="#menu"/></svg></button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero" aria-labelledby="name">
+      <picture class="landscape day">
+        <source media="(max-aspect-ratio: 3/5)" srcset="assets/spring-mobile.webp">
+        <source media="(max-aspect-ratio: 10/11)" srcset="assets/spring-tablet.webp">
+        <img alt="" src="assets/spring.webp" fetchpriority="high">
+      </picture>
+      <picture class="landscape night">
+        <source media="(max-aspect-ratio: 3/5)" srcset="assets/moon-mobile.webp">
+        <source media="(max-aspect-ratio: 10/11)" srcset="assets/moon-tablet.webp">
+        <img alt="" src="assets/moon.webp" fetchpriority="low">
+      </picture>
+      <div class="haze"></div>
+      <div class="petals" aria-hidden="true"></div>
+      <div class="invitation">
+        <h1 id="name"><img src="assets/wordmark.webp" alt="清明寻梦" width="1440" height="480"><span class="seal" aria-hidden="true">寄思</span></h1>
+        <p class="motto">别让思念，找不到方向<span>。</span></p>
+        <p class="summary">记录墓址与家谱，远在他乡也能委托祭扫。</p>
+        <div class="actions">
+          <button class="btn primary" data-wechat><svg><use href="#wechat"/></svg>打开小程序</button>
+          <a class="btn outline" href="#river"><svg><use href="#flower"/></svg>点灯寄思</a>
+        </div>
+      </div>
+      <a class="explore" href="#guide"><span>向下探索</span><i></i></a>
+    </section>
+
+    <section class="guide" id="guide" aria-labelledby="guide-title">
+      <div class="guide-inner">
+        <div class="guide-intro">
+          <p class="eyebrow"><svg><use href="#twig"/></svg>小程序导览</p>
+          <h2 id="guide-title">记住下一次的路</h2>
+          <p>有一年清明，一位亲戚在山里转了近两个小时，还是没找到自家的墓地。这便是「清明寻梦」的缘起。</p>
+        </div>
+        <div class="device" aria-live="polite">
+          <div id="screen" role="tabpanel" aria-labelledby="tab-home">
+            <img src="assets/home.webp" width="620" height="1170" loading="lazy" alt="清明寻梦首页，右下方有添加和我的两个入口">
+            <img src="assets/photo.webp" width="620" height="1170" loading="lazy" hidden alt="添加纪念档案的照片上传和基本信息填写界面">
+            <img src="assets/family.webp" width="620" height="1170" loading="lazy" hidden alt="纪念对象、录入家谱、地图选点和当前位置界面">
+          </div>
+        </div>
+        <div class="guide-steps">
+          <div class="steps" role="tablist" aria-label="建档步骤" aria-orientation="vertical">
+            <button id="tab-home" role="tab" aria-selected="true" aria-controls="screen">
+              <svg><use href="#book"/></svg><span>添加纪念档案</span>
+            </button>
+            <p>在微信打开「清明寻梦」，轻触首页右下角的「添加」，为家人建立一份纪念档案。</p>
+            <button id="tab-photo" role="tab" aria-selected="false" aria-controls="screen" tabindex="-1">
+              <svg><use href="#photo-icon"/></svg><span>拍照识别碑文</span>
+            </button>
+            <p>第一张选清晰完整的纪念碑正面照，小程序会自动识别碑文。核对姓名和生卒日期，再补充其他照片，最多可上传六张。</p>
+            <button id="tab-location" role="tab" aria-selected="false" aria-controls="screen" tabindex="-1">
+              <svg><use href="#pin"/></svg><span>标位置，录家谱</span>
+            </button>
+            <p>在地图上选点，记下排号和附近的路标，方便下次导航。再录入亲属关系，把家人的名字连成一张家谱。</p>
+          </div>
+          <button class="btn primary" data-wechat><svg><use href="#wechat"/></svg>打开小程序</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="services" aria-labelledby="service-title">
+      <p class="eyebrow"><svg><use href="#twig"/></svg>纪念服务<svg><use href="#twig"/></svg></p>
+      <h2 id="service-title">用自己的方式，寄托思念</h2>
+      <div class="scrolls">
+        <button class="scroll" aria-haspopup="dialog">
+          <span class="painting" style="--x:0%"></span><span class="label">线上纪念</span><i></i>
+        </button>
+        <button class="scroll" aria-haspopup="dialog">
+          <span class="painting" style="--x:33.3333%"></span><span class="label">代办委托</span><i></i>
+        </button>
+        <button class="scroll" aria-haspopup="dialog">
+          <span class="painting" style="--x:66.6667%"></span><span class="label">公众纪念</span><i></i>
+        </button>
+        <button class="scroll" aria-haspopup="dialog">
+          <span class="painting" style="--x:100%"></span><span class="label">纪念灵宠</span><i></i>
+        </button>
+      </div>
+    </section>
+
+    <section class="river" id="river" aria-labelledby="river-title">
+      <div class="water" aria-hidden="true"><div class="halo"></div><div class="sparks"></div></div>
+      <div class="river-text">
+        <p class="eyebrow"><svg><use href="#flower"/></svg>点灯寄思</p>
+        <h2 id="river-title">为想念的人，点一盏灯</h2>
+        <form id="letter">
+          <label class="writing">
+            <textarea aria-label="思念寄语" placeholder="写一句想对你说的话……" rows="3" maxlength="48"></textarea>
+            <span aria-hidden="true"><span id="length">0</span> / 48</span>
+          </label>
+          <button class="btn light" type="submit"><svg><use href="#flower"/></svg>点亮河灯</button>
+          <p class="privacy">也可以默默点灯。寄语只在此页显示，不会上传。</p>
+        </form>
+        <div class="lit" hidden aria-live="polite">
+          <p id="words"></p>
+          <div class="actions">
+            <button class="btn light" id="keepsake">生成纪念笺</button>
+            <button class="again">再点一盏</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="farewell">
+      <img src="assets/bridge.svg" width="60" height="60" alt="">
+      <h2>清明寻梦</h2>
+      <p>在微信「小程序」里搜索「清明寻梦」</p>
+      <button data-wechat class="btn primary"><svg><use href="#wechat"/></svg>打开小程序</button>
+    </section>
+  </main>
+
+  <dialog id="service" aria-labelledby="service-name">
+    <button class="close" aria-label="关闭"><svg><use href="#close"/></svg></button>
+    <div class="painting"></div>
+    <div class="service-copy">
+      <p class="eyebrow"><svg><use href="#twig"/></svg>纪念服务</p>
+      <h2 id="service-name"></h2>
+      <p id="service-detail"></p>
+      <strong>小程序内入口</strong>
+      <p id="service-path"></p>
+      <button data-wechat class="btn primary"><svg><use href="#wechat"/></svg>打开小程序</button>
+    </div>
+  </dialog>
+  <dialog id="wechat-open" aria-labelledby="wechat-title">
+    <button class="close" aria-label="关闭"><svg><use href="#close"/></svg></button>
+    <div class="app-icon"></div>
+    <h2 id="wechat-title">微信打开「清明寻梦」</h2>
+    <p>在微信搜索 <strong>清明寻梦</strong>，选择「小程序」。<br>也可以把下方链接发给微信文件传输助手，再点开聊天中的链接。</p>
+    <input readonly aria-label="小程序链接" value="#小程序://清明寻梦/wORwdq0L9IyDGAx">
+    <button class="btn primary" id="copy"><svg><use href="#wechat"/></svg>复制小程序链接</button>
+    <p class="feedback" role="status"></p>
+  </dialog>
+  <dialog id="print" aria-label="纪念笺">
+    <button class="close" aria-label="关闭"><svg><use href="#close"/></svg></button>
+    <img alt="你为想念的人写下的纪念笺">
+    <a class="btn primary" download="清明寻梦·纪念笺.png">保存图片</a>
+    <p>手机上也可以长按图片保存</p>
+  </dialog>
+  <div class="notice" role="status"></div>
+</body>
+</html>
